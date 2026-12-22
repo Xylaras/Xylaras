@@ -1,33 +1,35 @@
-[![Alexandre Xylaras — Mathematics, code and research](assets/cover.jpg)](https://alexandre-xylaras.vercel.app/en/)
+<p align="center">
+  <a href="https://alexandre-xylaras.vercel.app/en/"><picture><source media="(max-width: 650px)" srcset="assets/hero-en-sm.svg"><img src="assets/hero-en.svg" width="100%" alt="Alexandre Xylaras — Student, developer and researcher."></picture></a>
+</p>
 
-[Português](README.md) · [Portfolio](https://alexandre-xylaras.vercel.app/en/) · [LinkedIn](https://www.linkedin.com/in/alexandrexylaras)
+<p align="center">
+  <a href="https://alexandre-xylaras.vercel.app/en/"><picture><source media="(max-width: 650px)" srcset="assets/site-en-sm.webp"><img src="assets/site-en.webp" width="23.5%" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/alexandrexylaras"><picture><source media="(max-width: 650px)" srcset="assets/linkedin-sm.webp"><img src="assets/linkedin.webp" width="23.5%" alt="LinkedIn"></picture></a>
+  <a href="mailto:alexandre.xylaras@gmail.com"><picture><source media="(max-width: 650px)" srcset="assets/mail-en-sm.webp"><img src="assets/mail-en.webp" width="23.5%" alt="Send email"></picture></a>
+  <a href="README.md"><picture><source media="(max-width: 650px)" srcset="assets/lang-en-sm.webp"><img src="assets/lang-en.webp" width="23.5%" alt="Português"></picture></a>
+</p>
 
-Math competitions got me into the habit of revisiting a problem after I solve it. Is there another way to get there? I bring that question to the classes I teach as a volunteer for public school students and to the prototypes I build with my teammates.
+<p align="center">
+  <a href="https://www.wilfind.com.br/"><picture><source media="(max-width: 650px)" srcset="assets/wilfind-en-sm.webp"><img src="assets/wilfind-en.webp" width="49%" alt="WilFind — AI and sensors for Wilson disease research. 1st place at Ideias Raras."></picture></a>
+  <a href="https://xpulso.vercel.app/"><picture><source media="(max-width: 650px)" srcset="assets/pulso-en-sm.webp"><img src="assets/pulso-en.webp" width="49%" alt="PULSO — Simulating how phones relay SOS messages during blackouts. 1st place at HackSP X NOIC."></picture></a>
+</p>
 
-## WilFind
+<p align="center">
+  <a href="https://alexandre-xylaras.vercel.app/en/#projetos"><picture><source media="(max-width: 650px)" srcset="assets/apolo-sm.webp"><img src="assets/apolo-en.webp" width="32%" alt="Apolo — Voice AI with memory"></picture></a>
+  <a href="https://alexandre-xylaras.vercel.app/en/#projetos"><picture><source media="(max-width: 650px)" srcset="assets/greenops-sm.webp"><img src="assets/greenops-en.webp" width="32%" alt="GreenOps — Cloud costs and emissions"></picture></a>
+  <a href="https://alexandre-xylaras.vercel.app/en/#projetos"><picture><source media="(max-width: 650px)" srcset="assets/vianacare-sm.webp"><img src="assets/vianacare-en.webp" width="32%" alt="VianaCare — Clinic scheduling"></picture></a>
+</p>
 
-Could a phone camera help a doctor investigate Wilson disease? That question led me to start **WilFind**. I built the prototype with Gustavo and Dante under the guidance of our teacher, Miguel da Hora. It brings eye photos, symptoms and test results into one report for a medical appointment. We also use an ESP32-S3 to record movement and pulse with an experimental wristband.
+<p align="center">
+  <a href="https://alexandre-xylaras.vercel.app/en/#habilidades"><picture><source media="(max-width: 650px)" srcset="assets/tech-sm.webp"><img src="assets/tech.webp" width="100%" alt="Python · TypeScript · JavaScript · C++ · SQL · Supabase"></picture></a>
+</p>
 
-The prototype still needs clinical validation. Our team won **first place at the Ideias Raras hackathon** at InovaHC.
+<p align="center">
+  <a href="https://www.wilfind.com.br/wilfind-documentacao-do-projeto.pdf">WilFind paper</a> ·
+  <a href="https://github.com/Xylaras/F-ton">PULSO code</a> ·
+  <a href="https://alexandre-xylaras.vercel.app/en/#conquistas">Awards</a>
+</p>
 
-[Explore WilFind](https://www.wilfind.com.br/) · [Read the technical paper in Portuguese](https://www.wilfind.com.br/wilfind-documentacao-do-projeto.pdf)
-
-## PULSO
-
-When a blackout takes the internet offline, how can a call for help get through? I helped build **PULSO** to explore that question. In the simulator, you can follow a message on the map as nearby phones relay it until it reaches a device with internet access. Our team won **HackSP X NOIC** and the award for the most technically complex project.
-
-[Try the simulator](https://xpulso.vercel.app/) · [Explore the code](https://github.com/Xylaras/F-ton)
-
-## Other projects
-
-| Project | What I built |
-| --- | --- |
-| **Apolo** | A voice and text assistant with a notebook that helps me pick up where I left off on my projects. |
-| **GreenOps** | A dashboard for comparing the cost and estimated emissions of running a workload in different cloud regions. |
-| **VianaCare** | A scheduling demo that connects a client's appointment request to a clinic team's calendar. |
-
-[Browse project demos and screenshots](https://alexandre-xylaras.vercel.app/en/#projetos)
-
-I learn to code with AI assistance. I break a problem into parts, review suggestions and test each step. I've worked with **Python, TypeScript, JavaScript, C++ and SQL**. I want to study biomedical engineering and keep building prototypes alongside the people who will use them.
-
-Have a research idea or a question about a project? [Get in touch](https://alexandre-xylaras.vercel.app/en/#contato).
+<p align="center">
+  <a href="https://alexandre-xylaras.vercel.app/en/#sobre"><picture><source media="(max-width: 650px)" srcset="assets/quote-en-sm.webp"><img src="assets/quote-en.webp" width="100%" alt="When you know your why, you can face any how"></picture></a>
+</p>
