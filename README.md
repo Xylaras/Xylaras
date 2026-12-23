@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://alexandre-xylaras.vercel.app/"><picture><source media="(max-width: 650px)" srcset="assets/hero-sm.svg"><img src="assets/hero.svg" width="94%" alt="Alexandre Xylaras — Estudante, desenvolvedor e pesquisador."></picture></a>
+  <a href="https://alexandrexylaras.com/"><picture><source media="(max-width: 650px)" srcset="assets/hero-sm.svg"><img src="assets/hero.svg" width="94%" alt="Alexandre Xylaras — Estudante, desenvolvedor e pesquisador."></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://alexandre-xylaras.vercel.app/"><picture><source media="(max-width: 650px)" srcset="assets/site-sm.webp"><img src="assets/site.webp" width="22%" alt="Portfólio"></picture></a>&nbsp;
+  <a href="https://alexandrexylaras.com/"><picture><source media="(max-width: 650px)" srcset="assets/site-sm.webp"><img src="assets/site.webp" width="22%" alt="Portfólio"></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/alexandrexylaras"><picture><source media="(max-width: 650px)" srcset="assets/linkedin-sm.webp"><img src="assets/linkedin.webp" width="22%" alt="LinkedIn"></picture></a>&nbsp;
   <a href="mailto:alexandre.xylaras@gmail.com"><picture><source media="(max-width: 650px)" srcset="assets/mail-sm.webp"><img src="assets/mail.webp" width="22%" alt="Enviar e-mail"></picture></a>&nbsp;
   <a href="README.en.md"><picture><source media="(max-width: 650px)" srcset="assets/lang-sm.webp"><img src="assets/lang.webp" width="22%" alt="English"></picture></a>
@@ -19,9 +19,9 @@
 </p>
 
 <p align="center">
-  <a href="https://alexandre-xylaras.vercel.app/#projetos"><picture><source media="(max-width: 650px)" srcset="assets/apolo-sm.webp"><img src="assets/apolo.webp" width="30%" alt="Apolo — IA com voz e memória"></picture></a>&nbsp;
-  <a href="https://alexandre-xylaras.vercel.app/#projetos"><picture><source media="(max-width: 650px)" srcset="assets/greenops-sm.webp"><img src="assets/greenops.webp" width="30%" alt="GreenOps — Custo e carbono na nuvem"></picture></a>&nbsp;
-  <a href="https://alexandre-xylaras.vercel.app/#projetos"><picture><source media="(max-width: 650px)" srcset="assets/vianacare-sm.webp"><img src="assets/vianacare.webp" width="30%" alt="VianaCare — Agenda para clínicas"></picture></a>
+  <a href="https://alexandrexylaras.com/#projetos"><picture><source media="(max-width: 650px)" srcset="assets/apolo-sm.webp"><img src="assets/apolo.webp" width="30%" alt="Apolo — IA com voz e memória"></picture></a>&nbsp;
+  <a href="https://alexandrexylaras.com/#projetos"><picture><source media="(max-width: 650px)" srcset="assets/greenops-sm.webp"><img src="assets/greenops.webp" width="30%" alt="GreenOps — Custo e carbono na nuvem"></picture></a>&nbsp;
+  <a href="https://alexandrexylaras.com/#projetos"><picture><source media="(max-width: 650px)" srcset="assets/vianacare-sm.webp"><img src="assets/vianacare.webp" width="30%" alt="VianaCare — Agenda para clínicas"></picture></a>
 </p>
 
 <h3 align="center">
@@ -29,7 +29,7 @@
 </h3>
 
 <p align="center">
-  <a href="https://alexandre-xylaras.vercel.app/#habilidades"><picture><source media="(max-width: 650px)" srcset="assets/tech-sm.webp"><img src="assets/tech.webp" width="94%" alt="Python · TypeScript · JavaScript · C++ · SQL · Supabase"></picture></a>
+  <a href="https://alexandrexylaras.com/#habilidades"><picture><source media="(max-width: 650px)" srcset="assets/tech-sm.webp"><img src="assets/tech.webp" width="94%" alt="Python · TypeScript · JavaScript · C++ · SQL · Supabase"></picture></a>
 </p>
 
 <h3 align="center">
@@ -39,9 +39,9 @@
 <p align="center">
   <a href="https://www.wilfind.com.br/wilfind-documentacao-do-projeto.pdf"><picture><source media="(max-width: 650px)" srcset="assets/paper-sm.webp"><img src="assets/paper.webp" width="30%" alt="Artigo do WilFind"></picture></a>&nbsp;
   <a href="https://github.com/Xylaras/F-ton"><picture><source media="(max-width: 650px)" srcset="assets/code-sm.webp"><img src="assets/code.webp" width="30%" alt="Código do PULSO"></picture></a>&nbsp;
-  <a href="https://alexandre-xylaras.vercel.app/#conquistas"><picture><source media="(max-width: 650px)" srcset="assets/awards-sm.webp"><img src="assets/awards.webp" width="30%" alt="Conquistas"></picture></a>
+  <a href="https://alexandrexylaras.com/#conquistas"><picture><source media="(max-width: 650px)" srcset="assets/awards-sm.webp"><img src="assets/awards.webp" width="30%" alt="Conquistas"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://alexandre-xylaras.vercel.app/#sobre"><picture><source media="(max-width: 650px)" srcset="assets/quote-sm.webp"><img src="assets/quote.webp" width="94%" alt="Quem tem um porquê enfrenta qualquer como"></picture></a>
+  <a href="https://alexandrexylaras.com/#sobre"><picture><source media="(max-width: 650px)" srcset="assets/quote-sm.webp"><img src="assets/quote.webp" width="94%" alt="Quem tem um porquê enfrenta qualquer como"></picture></a>
 </p>
